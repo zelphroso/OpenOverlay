@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=OpenOverlay
+Comment=An overlay for the desktop and anything fullscreen
+Exec=openoverlay
+Terminal=false
+Categories=Utility;
+StartupNotify=false
