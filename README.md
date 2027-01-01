@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-planning-6BB8F0" alt="Status: planning">
+  <img src="https://img.shields.io/badge/status-milestone%201%20(untested%20on%20hardware)-6BB8F0" alt="Status: milestone 1, untested on hardware">
   <img src="https://img.shields.io/badge/platform-Linux%20(Wayland%20first)-1668B8" alt="Platform: Linux, Wayland first">
   <img src="https://img.shields.io/badge/license-Apache--2.0-1668B8" alt="License: Apache-2.0">
 </p>
@@ -24,7 +24,7 @@
 ---
 
 > [!WARNING]
-> OpenOverlay is in planning. There is no code to install yet, and everything below describes the design.
+> OpenOverlay is at milestone 1 of 5: an empty overlay that opens above fullscreen apps, with its shortcuts and panic key. It has only been run in a headless KWin session so far, not on real hardware. There are no widgets yet, and the features below describe the design.
 
 > [!NOTE]
 > **Vibecoded disclaimer:** OpenOverlay is built with AI (Claude). The README, roadmap, build spec and banner were AI-generated, and the code is planned to be written with Claude Code.
@@ -60,7 +60,23 @@ Rust does the work and Qt Quick draws it. The first target is KDE Plasma on Wayl
 
 ## Install
 
-Not available yet. Planned: Flatpak, and a manual install from GitHub.
+For testing only, on KDE Plasma 6 (Wayland). You need Rust, a C++ compiler, the Qt 6 base and Declarative development files, and LayerShellQt. `install.sh` tells you what is missing.
+
+```bash
+git clone -b dev https://github.com/zelphroso/OpenOverlay.git
+```
+
+```bash
+cd OpenOverlay && ./install.sh
+```
+
+```bash
+openoverlay
+```
+
+It installs into your home folder (`~/.local/bin` and a `.desktop` file) and `uninstall.sh` removes it. The first start asks you to confirm the two shortcuts. `openoverlay --help` lists the commands, such as `openoverlay toggle`, which you can bind to keys by hand if the shortcut portal is not available.
+
+A Flatpak is planned.
 
 ---
 
