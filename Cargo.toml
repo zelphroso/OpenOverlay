@@ -1,0 +1,16 @@
+[package]
+name = "openoverlay"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "An overlay for the desktop and anything fullscreen on Linux"
+repository = "https://github.com/zelphroso/OpenOverlay"
+
+# CXX-Qt is pinned exactly: its macro, library and build crates must match.
+[dependencies]
+cxx = "1.0.95"
+cxx-qt = "=0.10.0"
+cxx-qt-lib = { version = "=0.10.0", features = ["qt_gui", "qt_qml"] }
+
+[build-dependencies]
+cxx-qt-build = "=0.10.0"
